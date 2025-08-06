@@ -1,0 +1,2 @@
+# Simple Study Group Organizer
+
